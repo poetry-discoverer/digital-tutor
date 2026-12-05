@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l2",
+  "unitId": "u1",
+  "order": 2,
+  "labelAr": "الحروف 2: ج ح خ د",
+  "labelEn": "Letters 2: Jeem, Ḥaa, Khaa, Daal",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ج، ح، خ، د.",
+  "descEn": "Learn the names and shapes of Jeem, Ḥaa, Khaa, Daal.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ج",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف جيم: نقطة واحدة داخلها، ومثاله أول حرف في «جمل».",
+   "noteEn": "Jeem has one dot inside and makes j as in \"jam\".",
+   "say": "ja",
+   "check": {
+    "kind": "letter",
+    "answer": "jim",
+    "distractors": [
+     "ha",
+     "kha",
+     "dad"
+    ]
+   },
+   "id": "u1-l2-c01",
+   "lessonId": "u1-l2",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ح",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف حاء: بلا نقاط، ومثاله أول حرف في «حصان».",
+   "noteEn": "Ḥaa has no dots and makes a soft breathy h from the throat.",
+   "say": "ḥa",
+   "check": {
+    "kind": "letter",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u1-l2-c02",
+   "lessonId": "u1-l2",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "خ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف خاء: نقطة واحدة فوقها، ومثاله أول حرف في «خبز».",
+   "noteEn": "Khaa has one dot above and makes kh like the \"ch\" in Scottish \"loch\".",
+   "say": "kha",
+   "check": {
+    "kind": "letter",
+    "answer": "kha",
+    "distractors": [
+     "jim",
+     "ha",
+     "dha2"
+    ]
+   },
+   "id": "u1-l2-c03",
+   "lessonId": "u1-l2",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "د",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف دال: بلا نقاط، ومثاله أول حرف في «دب».",
+   "noteEn": "Daal has no dots and makes d as in \"dog\".",
+   "say": "da",
+   "check": {
+    "kind": "letter",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "dha2",
+     "mim"
+    ]
+   },
+   "id": "u1-l2-c04",
+   "lessonId": "u1-l2",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

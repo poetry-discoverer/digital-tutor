@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l5",
+  "unitId": "u1",
+  "order": 5,
+  "labelAr": "الحروف 5: ظ ع غ ف",
+  "labelEn": "Letters 5: Ẓaa, ʿAyn, Ghayn, Faa",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ظ، ع، غ، ف.",
+  "descEn": "Learn the names and shapes of Ẓaa, ʿAyn, Ghayn, Faa.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ظ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ظاء: نقطة واحدة فوقها، ومثاله أول حرف في «ظرف».",
+   "noteEn": "Ẓaa has one dot above and makes a heavy \"th\" as in \"this\".",
+   "say": "ẓa",
+   "check": {
+    "kind": "letter",
+    "answer": "dha2",
+    "distractors": [
+     "ta2",
+     "hh",
+     "jim"
+    ]
+   },
+   "id": "u1-l5-c01",
+   "lessonId": "u1-l5",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ع",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف عين: بلا نقاط، ومثاله أول حرف في «عين».",
+   "noteEn": "ʿAyn has no dots and makes a deep sound squeezed from the throat.",
+   "say": "ʿa",
+   "check": {
+    "kind": "letter",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "waw",
+     "ha"
+    ]
+   },
+   "id": "u1-l5-c02",
+   "lessonId": "u1-l5",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "غ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف غين: نقطة واحدة فوقها، ومثاله أول حرف في «غراب».",
+   "noteEn": "Ghayn has one dot above and makes a gargling sound at the back of the throat.",
+   "say": "gha",
+   "check": {
+    "kind": "letter",
+    "answer": "ghayn",
+    "distractors": [
+     "ayn",
+     "ya",
+     "kha"
+    ]
+   },
+   "id": "u1-l5-c03",
+   "lessonId": "u1-l5",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ف",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف فاء: نقطة واحدة فوقها، ومثاله أول حرف في «فيل».",
+   "noteEn": "Faa has one dot above and makes f as in \"fan\".",
+   "say": "fa",
+   "check": {
+    "kind": "letter",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "alif",
+     "dal"
+    ]
+   },
+   "id": "u1-l5-c04",
+   "lessonId": "u1-l5",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

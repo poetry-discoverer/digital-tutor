@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poetry-discoverer.github.io/digital-tutor/sitemap.xml

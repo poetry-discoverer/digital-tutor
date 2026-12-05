@@ -1,0 +1,290 @@
+{
+ "lesson": {
+  "id": "u1-l10",
+  "unitId": "u1",
+  "order": 10,
+  "labelAr": "الفتحة 3: من العين إلى الياء",
+  "labelEn": "Fatha 3: ʿAyn to Yaa",
+  "descAr": "نكمل الحروف المفتوحة حتى الياء.",
+  "descEn": "Finish the alphabet with a fatha, up to Ya.",
+  "status": "draft",
+  "cardCount": 11
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "عَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف عين وفوقه فتحة، يُقرأ «ʿa».",
+   "noteEn": "ʿAyn with a fatha is read \"ʿa\".",
+   "say": "ʿa",
+   "check": {
+    "kind": "sound",
+    "answer": "ayn",
+    "distractors": [
+     "ghayn",
+     "waw",
+     "ha"
+    ]
+   },
+   "id": "u1-l10-c01",
+   "lessonId": "u1-l10",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "غَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف غين وفوقه فتحة، يُقرأ «gha».",
+   "noteEn": "Ghayn with a fatha is read \"gha\".",
+   "say": "gha",
+   "check": {
+    "kind": "sound",
+    "answer": "ghayn",
+    "distractors": [
+     "ayn",
+     "ya",
+     "kha"
+    ]
+   },
+   "id": "u1-l10-c02",
+   "lessonId": "u1-l10",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف فاء وفوقه فتحة، يُقرأ «fa».",
+   "noteEn": "Faa with a fatha is read \"fa\".",
+   "say": "fa",
+   "check": {
+    "kind": "sound",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "alif",
+     "dal"
+    ]
+   },
+   "id": "u1-l10-c03",
+   "lessonId": "u1-l10",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "قَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف قاف وفوقه فتحة، يُقرأ «qa».",
+   "noteEn": "Qaaf with a fatha is read \"qa\".",
+   "say": "qa",
+   "check": {
+    "kind": "sound",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "dhal"
+    ]
+   },
+   "id": "u1-l10-c04",
+   "lessonId": "u1-l10",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف كاف وفوقه فتحة، يُقرأ «ka».",
+   "noteEn": "Kaaf with a fatha is read \"ka\".",
+   "say": "ka",
+   "check": {
+    "kind": "sound",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "ta",
+     "ra"
+    ]
+   },
+   "id": "u1-l10-c05",
+   "lessonId": "u1-l10",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "لَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف لام وفوقه فتحة، يُقرأ «la».",
+   "noteEn": "Laam with a fatha is read \"la\".",
+   "say": "la",
+   "check": {
+    "kind": "sound",
+    "answer": "lam",
+    "distractors": [
+     "kaf",
+     "tha",
+     "zay"
+    ]
+   },
+   "id": "u1-l10-c06",
+   "lessonId": "u1-l10",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "مَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ميم وفوقه فتحة، يُقرأ «ma».",
+   "noteEn": "Meem with a fatha is read \"ma\".",
+   "say": "ma",
+   "check": {
+    "kind": "sound",
+    "answer": "mim",
+    "distractors": [
+     "waw",
+     "jim",
+     "sin"
+    ]
+   },
+   "id": "u1-l10-c07",
+   "lessonId": "u1-l10",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف نون وفوقه فتحة، يُقرأ «na».",
+   "noteEn": "Noon with a fatha is read \"na\".",
+   "say": "na",
+   "check": {
+    "kind": "sound",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u1-l10-c08",
+   "lessonId": "u1-l10",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "هَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف هاء وفوقه فتحة، يُقرأ «ha».",
+   "noteEn": "Haa with a fatha is read \"ha\".",
+   "say": "ha",
+   "check": {
+    "kind": "sound",
+    "answer": "hh",
+    "distractors": [
+     "ha",
+     "dal",
+     "dad"
+    ]
+   },
+   "id": "u1-l10-c09",
+   "lessonId": "u1-l10",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "وَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف واو وفوقه فتحة، يُقرأ «wa».",
+   "noteEn": "Waaw with a fatha is read \"wa\".",
+   "say": "wa",
+   "check": {
+    "kind": "sound",
+    "answer": "waw",
+    "distractors": [
+     "ra",
+     "mim",
+     "dhal"
+    ]
+   },
+   "id": "u1-l10-c10",
+   "lessonId": "u1-l10",
+   "order": 10,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "يَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ياء وفوقه فتحة، يُقرأ «ya».",
+   "noteEn": "Yaa with a fatha is read \"ya\".",
+   "say": "ya",
+   "check": {
+    "kind": "sound",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u1-l10-c11",
+   "lessonId": "u1-l10",
+   "order": 11,
+   "audioUrl": ""
+  }
+ ]
+}

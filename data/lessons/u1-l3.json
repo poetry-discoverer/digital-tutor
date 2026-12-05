@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l3",
+  "unitId": "u1",
+  "order": 3,
+  "labelAr": "الحروف 3: ذ ر ز س",
+  "labelEn": "Letters 3: Dhaal, Raa, Zay, Seen",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ذ، ر، ز، س.",
+  "descEn": "Learn the names and shapes of Dhaal, Raa, Zay, Seen.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ذ",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ذال: نقطة واحدة فوقها، ومثاله أول حرف في «ذهب».",
+   "noteEn": "Dhaal has one dot above and makes th as in \"this\".",
+   "say": "dha",
+   "check": {
+    "kind": "letter",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ayn",
+     "nun"
+    ]
+   },
+   "id": "u1-l3-c01",
+   "lessonId": "u1-l3",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ر",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف راء: بلا نقاط، ومثاله أول حرف في «رمان».",
+   "noteEn": "Raa has no dots and makes a rolled r.",
+   "say": "ra",
+   "check": {
+    "kind": "letter",
+    "answer": "ra",
+    "distractors": [
+     "zay",
+     "waw",
+     "ghayn"
+    ]
+   },
+   "id": "u1-l3-c02",
+   "lessonId": "u1-l3",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ز",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف زاي: نقطة واحدة فوقها، ومثاله أول حرف في «زهرة».",
+   "noteEn": "Zay has one dot above and makes z as in \"zoo\".",
+   "say": "za",
+   "check": {
+    "kind": "letter",
+    "answer": "zay",
+    "distractors": [
+     "ra",
+     "fa",
+     "waw"
+    ]
+   },
+   "id": "u1-l3-c03",
+   "lessonId": "u1-l3",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "س",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف سين: بلا نقاط، ومثاله أول حرف في «سمك».",
+   "noteEn": "Seen has no dots and makes s as in \"sun\".",
+   "say": "sa",
+   "check": {
+    "kind": "letter",
+    "answer": "sin",
+    "distractors": [
+     "shin",
+     "qaf",
+     "ya"
+    ]
+   },
+   "id": "u1-l3-c04",
+   "lessonId": "u1-l3",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

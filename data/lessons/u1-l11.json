@@ -1,0 +1,345 @@
+{
+ "lesson": {
+  "id": "u1-l11",
+  "unitId": "u1",
+  "order": 11,
+  "labelAr": "كلمات بالفتحة",
+  "labelEn": "Words with fatha",
+  "descAr": "نقرأ كلمات من ثلاثة مقاطع كلها مفتوحة.",
+  "descEn": "Read three-syllable words where every letter has a fatha.",
+  "status": "draft",
+  "cardCount": 10
+ },
+ "cards": [
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "كَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kataba» ومعناها: خَطَّ بالقلم.",
+   "noteEn": "Read \"kataba\", which means \"he wrote\".",
+   "say": "kataba",
+   "check": {
+    "kind": "first",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "ta",
+     "ra"
+    ]
+   },
+   "id": "u1-l11-c01",
+   "lessonId": "u1-l11",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "ذَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "هَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "بَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dhahaba» ومعناها: مشى إلى مكان.",
+   "noteEn": "Read \"dhahaba\", which means \"he went\".",
+   "say": "dhahaba",
+   "check": {
+    "kind": "first",
+    "answer": "dhal",
+    "distractors": [
+     "dal",
+     "ayn",
+     "nun"
+    ]
+   },
+   "id": "u1-l11-c02",
+   "lessonId": "u1-l11",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "سَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «darasa» ومعناها: تعلّم وذاكر.",
+   "noteEn": "Read \"darasa\", which means \"he studied\".",
+   "say": "darasa",
+   "check": {
+    "kind": "first",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "dha2",
+     "mim"
+    ]
+   },
+   "id": "u1-l11-c03",
+   "lessonId": "u1-l11",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "فَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "تَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "حَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «fataḥa» ومعناها: عكس أغلق.",
+   "noteEn": "Read \"fataḥa\", which means \"he opened\".",
+   "say": "fataḥa",
+   "check": {
+    "kind": "first",
+    "answer": "fa",
+    "distractors": [
+     "qaf",
+     "alif",
+     "dal"
+    ]
+   },
+   "id": "u1-l11-c04",
+   "lessonId": "u1-l11",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "عَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «samiʿa» ومعناها: أصغى بأذنه.",
+   "noteEn": "Read \"samiʿa\", which means \"he heard\".",
+   "say": "samiʿa",
+   "check": {
+    "kind": "first",
+    "answer": "sin",
+    "distractors": [
+     "shin",
+     "qaf",
+     "ya"
+    ]
+   },
+   "id": "u1-l11-c05",
+   "lessonId": "u1-l11",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "نَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "ظَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "رَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «naẓara» ومعناها: وجّه عينه.",
+   "noteEn": "Read \"naẓara\", which means \"he looked\".",
+   "say": "naẓara",
+   "check": {
+    "kind": "first",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u1-l11-c06",
+   "lessonId": "u1-l11",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "خَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "رَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "جَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «kharaja» ومعناها: عكس دخل.",
+   "noteEn": "Read \"kharaja\", which means \"he went out\".",
+   "say": "kharaja",
+   "check": {
+    "kind": "first",
+    "answer": "kha",
+    "distractors": [
+     "jim",
+     "ha",
+     "dha2"
+    ]
+   },
+   "id": "u1-l11-c07",
+   "lessonId": "u1-l11",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "دَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "خَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «dakhala» ومعناها: عكس خرج.",
+   "noteEn": "Read \"dakhala\", which means \"he entered\".",
+   "say": "dakhala",
+   "check": {
+    "kind": "first",
+    "answer": "dal",
+    "distractors": [
+     "dhal",
+     "dha2",
+     "mim"
+    ]
+   },
+   "id": "u1-l11-c08",
+   "lessonId": "u1-l11",
+   "order": 8,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "حَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "مَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "لَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «ḥamala» ومعناها: رفع على ظهره.",
+   "noteEn": "Read \"ḥamala\", which means \"he carried\".",
+   "say": "ḥamala",
+   "check": {
+    "kind": "first",
+    "answer": "ha",
+    "distractors": [
+     "jim",
+     "kha",
+     "hh"
+    ]
+   },
+   "id": "u1-l11-c09",
+   "lessonId": "u1-l11",
+   "order": 9,
+   "audioUrl": ""
+  },
+  {
+   "type": "word",
+   "segments": [
+    {
+     "text": "رَ",
+     "color": "#0c3d22"
+    },
+    {
+     "text": "سَ",
+     "color": "#8a3b1f"
+    },
+    {
+     "text": "مَ",
+     "color": "#a8781f"
+    }
+   ],
+   "noteAr": "تُقرأ «rasama» ومعناها: صوّر بالقلم.",
+   "noteEn": "Read \"rasama\", which means \"he drew\".",
+   "say": "rasama",
+   "check": {
+    "kind": "first",
+    "answer": "ra",
+    "distractors": [
+     "zay",
+     "waw",
+     "ghayn"
+    ]
+   },
+   "id": "u1-l11-c10",
+   "lessonId": "u1-l11",
+   "order": 10,
+   "audioUrl": ""
+  }
+ ]
+}

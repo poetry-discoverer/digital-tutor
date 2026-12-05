@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l4",
+  "unitId": "u1",
+  "order": 4,
+  "labelAr": "الحروف 4: ش ص ض ط",
+  "labelEn": "Letters 4: Sheen, Ṣaad, Ḍaad, Ṭaa",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ش، ص، ض، ط.",
+  "descEn": "Learn the names and shapes of Sheen, Ṣaad, Ḍaad, Ṭaa.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ش",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف شين: ثلاث نقاط فوقها، ومثاله أول حرف في «شمس».",
+   "noteEn": "Sheen has three dots above and makes sh as in \"ship\".",
+   "say": "sha",
+   "check": {
+    "kind": "letter",
+    "answer": "shin",
+    "distractors": [
+     "sin",
+     "kaf",
+     "alif"
+    ]
+   },
+   "id": "u1-l4-c01",
+   "lessonId": "u1-l4",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ص",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف صاد: بلا نقاط، ومثاله أول حرف في «صقر».",
+   "noteEn": "Ṣaad has no dots and makes a heavy, full s.",
+   "say": "ṣa",
+   "check": {
+    "kind": "letter",
+    "answer": "sad",
+    "distractors": [
+     "dad",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u1-l4-c02",
+   "lessonId": "u1-l4",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ض",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ضاد: نقطة واحدة فوقها، ومثاله أول حرف في «ضفدع».",
+   "noteEn": "Ḍaad has one dot above and makes a heavy, full d.",
+   "say": "ḍa",
+   "check": {
+    "kind": "letter",
+    "answer": "dad",
+    "distractors": [
+     "sad",
+     "mim",
+     "ta"
+    ]
+   },
+   "id": "u1-l4-c03",
+   "lessonId": "u1-l4",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ط",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف طاء: بلا نقاط، ومثاله أول حرف في «طائر».",
+   "noteEn": "Ṭaa has no dots and makes a heavy, full t.",
+   "say": "ṭa",
+   "check": {
+    "kind": "letter",
+    "answer": "ta2",
+    "distractors": [
+     "dha2",
+     "nun",
+     "tha"
+    ]
+   },
+   "id": "u1-l4-c04",
+   "lessonId": "u1-l4",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

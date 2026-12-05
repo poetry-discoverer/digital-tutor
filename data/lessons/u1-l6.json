@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l6",
+  "unitId": "u1",
+  "order": 6,
+  "labelAr": "الحروف 6: ق ك ل م",
+  "labelEn": "Letters 6: Qaaf, Kaaf, Laam, Meem",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ق، ك، ل، م.",
+  "descEn": "Learn the names and shapes of Qaaf, Kaaf, Laam, Meem.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ق",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف قاف: نقطتان فوقها، ومثاله أول حرف في «قمر».",
+   "noteEn": "Qaaf has two dots above and makes a deep k from the back of the throat.",
+   "say": "qa",
+   "check": {
+    "kind": "letter",
+    "answer": "qaf",
+    "distractors": [
+     "fa",
+     "ba",
+     "dhal"
+    ]
+   },
+   "id": "u1-l6-c01",
+   "lessonId": "u1-l6",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ك",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف كاف: بلا نقاط، ومثاله أول حرف في «كتاب».",
+   "noteEn": "Kaaf has no dots and makes k as in \"kite\".",
+   "say": "ka",
+   "check": {
+    "kind": "letter",
+    "answer": "kaf",
+    "distractors": [
+     "lam",
+     "ta",
+     "ra"
+    ]
+   },
+   "id": "u1-l6-c02",
+   "lessonId": "u1-l6",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ل",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف لام: بلا نقاط، ومثاله أول حرف في «ليمون».",
+   "noteEn": "Laam has no dots and makes l as in \"lamp\".",
+   "say": "la",
+   "check": {
+    "kind": "letter",
+    "answer": "lam",
+    "distractors": [
+     "kaf",
+     "tha",
+     "zay"
+    ]
+   },
+   "id": "u1-l6-c03",
+   "lessonId": "u1-l6",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "م",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ميم: بلا نقاط، ومثاله أول حرف في «موز».",
+   "noteEn": "Meem has no dots and makes m as in \"moon\".",
+   "say": "ma",
+   "check": {
+    "kind": "letter",
+    "answer": "mim",
+    "distractors": [
+     "waw",
+     "jim",
+     "sin"
+    ]
+   },
+   "id": "u1-l6-c04",
+   "lessonId": "u1-l6",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

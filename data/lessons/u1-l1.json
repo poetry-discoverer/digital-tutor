@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l1",
+  "unitId": "u1",
+  "order": 1,
+  "labelAr": "الحروف 1: ا ب ت ث",
+  "labelEn": "Letters 1: Alif, Ba, Ta, Tha",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ا، ب، ت، ث.",
+  "descEn": "Learn the names and shapes of Alif, Ba, Ta, Tha.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ا",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ألف: بلا نقاط، ومثاله أول حرف في «أرنب».",
+   "noteEn": "Alif has no dots and makes a long \"aa\" when it carries a sound.",
+   "say": "a",
+   "check": {
+    "kind": "letter",
+    "answer": "alif",
+    "distractors": [
+     "dhal",
+     "ta2",
+     "lam"
+    ]
+   },
+   "id": "u1-l1-c01",
+   "lessonId": "u1-l1",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ب",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف باء: نقطة واحدة تحتها، ومثاله أول حرف في «بيت».",
+   "noteEn": "Ba has one dot below and makes b as in \"bat\".",
+   "say": "ba",
+   "check": {
+    "kind": "letter",
+    "answer": "ba",
+    "distractors": [
+     "ta",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u1-l1-c02",
+   "lessonId": "u1-l1",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ت",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف تاء: نقطتان فوقها، ومثاله أول حرف في «تفاح».",
+   "noteEn": "Ta has two dots above and makes t as in \"tap\".",
+   "say": "ta",
+   "check": {
+    "kind": "letter",
+    "answer": "ta",
+    "distractors": [
+     "ba",
+     "tha",
+     "nun"
+    ]
+   },
+   "id": "u1-l1-c03",
+   "lessonId": "u1-l1",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ث",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ثاء: ثلاث نقاط فوقها، ومثاله أول حرف في «ثوب».",
+   "noteEn": "Tha has three dots above and makes th as in \"think\".",
+   "say": "tha",
+   "check": {
+    "kind": "letter",
+    "answer": "tha",
+    "distractors": [
+     "ba",
+     "ta",
+     "nun"
+    ]
+   },
+   "id": "u1-l1-c04",
+   "lessonId": "u1-l1",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}

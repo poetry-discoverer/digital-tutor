@@ -1,0 +1,215 @@
+{
+ "lesson": {
+  "id": "u1-l9",
+  "unitId": "u1",
+  "order": 9,
+  "labelAr": "الفتحة 2: من الراء إلى الظاء",
+  "labelEn": "Fatha 2: Raa to Ẓaa",
+  "descAr": "نقرأ مجموعة ثانية من الحروف المفتوحة.",
+  "descEn": "Read a second group of letters with a fatha.",
+  "status": "draft",
+  "cardCount": 8
+ },
+ "cards": [
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "رَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف راء وفوقه فتحة، يُقرأ «ra».",
+   "noteEn": "Raa with a fatha is read \"ra\".",
+   "say": "ra",
+   "check": {
+    "kind": "sound",
+    "answer": "ra",
+    "distractors": [
+     "zay",
+     "waw",
+     "ghayn"
+    ]
+   },
+   "id": "u1-l9-c01",
+   "lessonId": "u1-l9",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "زَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف زاي وفوقه فتحة، يُقرأ «za».",
+   "noteEn": "Zay with a fatha is read \"za\".",
+   "say": "za",
+   "check": {
+    "kind": "sound",
+    "answer": "zay",
+    "distractors": [
+     "ra",
+     "fa",
+     "waw"
+    ]
+   },
+   "id": "u1-l9-c02",
+   "lessonId": "u1-l9",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "سَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف سين وفوقه فتحة، يُقرأ «sa».",
+   "noteEn": "Seen with a fatha is read \"sa\".",
+   "say": "sa",
+   "check": {
+    "kind": "sound",
+    "answer": "sin",
+    "distractors": [
+     "shin",
+     "qaf",
+     "ya"
+    ]
+   },
+   "id": "u1-l9-c03",
+   "lessonId": "u1-l9",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "شَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف شين وفوقه فتحة، يُقرأ «sha».",
+   "noteEn": "Sheen with a fatha is read \"sha\".",
+   "say": "sha",
+   "check": {
+    "kind": "sound",
+    "answer": "shin",
+    "distractors": [
+     "sin",
+     "kaf",
+     "alif"
+    ]
+   },
+   "id": "u1-l9-c04",
+   "lessonId": "u1-l9",
+   "order": 4,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "صَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف صاد وفوقه فتحة، يُقرأ «ṣa».",
+   "noteEn": "Ṣaad with a fatha is read \"ṣa\".",
+   "say": "ṣa",
+   "check": {
+    "kind": "sound",
+    "answer": "sad",
+    "distractors": [
+     "dad",
+     "lam",
+     "ba"
+    ]
+   },
+   "id": "u1-l9-c05",
+   "lessonId": "u1-l9",
+   "order": 5,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ضَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ضاد وفوقه فتحة، يُقرأ «ḍa».",
+   "noteEn": "Ḍaad with a fatha is read \"ḍa\".",
+   "say": "ḍa",
+   "check": {
+    "kind": "sound",
+    "answer": "dad",
+    "distractors": [
+     "sad",
+     "mim",
+     "ta"
+    ]
+   },
+   "id": "u1-l9-c06",
+   "lessonId": "u1-l9",
+   "order": 6,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "طَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف طاء وفوقه فتحة، يُقرأ «ṭa».",
+   "noteEn": "Ṭaa with a fatha is read \"ṭa\".",
+   "say": "ṭa",
+   "check": {
+    "kind": "sound",
+    "answer": "ta2",
+    "distractors": [
+     "dha2",
+     "nun",
+     "tha"
+    ]
+   },
+   "id": "u1-l9-c07",
+   "lessonId": "u1-l9",
+   "order": 7,
+   "audioUrl": ""
+  },
+  {
+   "type": "syllable",
+   "segments": [
+    {
+     "text": "ظَ",
+     "color": "#8a3b1f"
+    }
+   ],
+   "noteAr": "حرف ظاء وفوقه فتحة، يُقرأ «ẓa».",
+   "noteEn": "Ẓaa with a fatha is read \"ẓa\".",
+   "say": "ẓa",
+   "check": {
+    "kind": "sound",
+    "answer": "dha2",
+    "distractors": [
+     "ta2",
+     "hh",
+     "jim"
+    ]
+   },
+   "id": "u1-l9-c08",
+   "lessonId": "u1-l9",
+   "order": 8,
+   "audioUrl": ""
+  }
+ ]
+}

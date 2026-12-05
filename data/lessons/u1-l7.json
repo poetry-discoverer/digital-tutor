@@ -1,0 +1,115 @@
+{
+ "lesson": {
+  "id": "u1-l7",
+  "unitId": "u1",
+  "order": 7,
+  "labelAr": "الحروف 7: ن ه و ي",
+  "labelEn": "Letters 7: Noon, Haa, Waaw, Yaa",
+  "descAr": "نتعرف على أسماء الحروف وأشكالها: ن، ه، و، ي.",
+  "descEn": "Learn the names and shapes of Noon, Haa, Waaw, Yaa.",
+  "status": "draft",
+  "cardCount": 4
+ },
+ "cards": [
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ن",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف نون: نقطة واحدة فوقها، ومثاله أول حرف في «نمر».",
+   "noteEn": "Noon has one dot above and makes n as in \"net\".",
+   "say": "na",
+   "check": {
+    "kind": "letter",
+    "answer": "nun",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u1-l7-c01",
+   "lessonId": "u1-l7",
+   "order": 1,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ه",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف هاء: بلا نقاط، ومثاله أول حرف في «هلال».",
+   "noteEn": "Haa has no dots and makes a light h as in \"hat\".",
+   "say": "ha",
+   "check": {
+    "kind": "letter",
+    "answer": "hh",
+    "distractors": [
+     "ha",
+     "dal",
+     "dad"
+    ]
+   },
+   "id": "u1-l7-c02",
+   "lessonId": "u1-l7",
+   "order": 2,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "و",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف واو: بلا نقاط، ومثاله أول حرف في «وردة».",
+   "noteEn": "Waaw has no dots and makes w as in \"water\".",
+   "say": "wa",
+   "check": {
+    "kind": "letter",
+    "answer": "waw",
+    "distractors": [
+     "ra",
+     "mim",
+     "dhal"
+    ]
+   },
+   "id": "u1-l7-c03",
+   "lessonId": "u1-l7",
+   "order": 3,
+   "audioUrl": ""
+  },
+  {
+   "type": "letter",
+   "segments": [
+    {
+     "text": "ي",
+     "color": "#0c3d22"
+    }
+   ],
+   "noteAr": "حرف ياء: نقطتان تحتها، ومثاله أول حرف في «يد».",
+   "noteEn": "Yaa has two dots below and makes y as in \"yes\".",
+   "say": "ya",
+   "check": {
+    "kind": "letter",
+    "answer": "ya",
+    "distractors": [
+     "ba",
+     "ta",
+     "tha"
+    ]
+   },
+   "id": "u1-l7-c04",
+   "lessonId": "u1-l7",
+   "order": 4,
+   "audioUrl": ""
+  }
+ ]
+}
